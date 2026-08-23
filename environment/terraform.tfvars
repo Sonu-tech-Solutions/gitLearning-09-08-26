@@ -4,7 +4,11 @@ mod-rg-test = {
     location = "westus"
   }
   rg2 = {
-    name     = "rg-gupta"
+    name     = "rg-gupta2"
+    location = "westus"
+  }
+  rg3 = {
+    name     = "rg-gupta3"
     location = "westus"
   }
 }
